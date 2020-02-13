@@ -1,0 +1,7 @@
+This is a wiki for the FU Berlin Bioinformatik Softwarepraktikum 2020 hosted by CUBI - Core Unit Bioinformatics, Berlin Institute of Health.
+
+Please excuse the mixup of German/English.
+
+- [Formalities / Red Tape](Formalities-and-Red-Tape)
+- [Tasks](Tasks)
+- [Notes / Links](Notes-and-Links)
