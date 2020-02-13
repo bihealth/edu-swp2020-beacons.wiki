@@ -1,3 +1,7 @@
+## Short List
+
+- ["Beacon"](#beacon)
+
 ## Literature
 
 - "Look Ma, Beacons!"
