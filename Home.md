@@ -3,5 +3,5 @@ This is a wiki for the FU Berlin Bioinformatik Softwarepraktikum 2020 hosted by 
 Please excuse the mixup of German/English.
 
 - [Formalities / Red Tape](Formalities-and-Red-Tape)
-- [Tasks](Tasks)
+- [Tasks and Components](Tasks-and-Components)
 - [Notes / Links](Notes-and-Links)
