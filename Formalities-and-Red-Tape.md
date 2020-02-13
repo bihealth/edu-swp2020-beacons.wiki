@@ -14,12 +14,3 @@
     3. Dokumentation des Softwareprojektes (API Dokumentation mit Sphinx, s.u., ggf. zusammen mit 4.)
     4. Kurze Beschreibung des fertigen Projektes und der einzelnen Komponenten (~1-2 Seiten je Teilnehmer\*in)
 - Sprache des Berichts deutsch oder englisch, aber nur eine (gemeinsame Entscheidung der Teilnemhmer\*innen).
-
-## Teilkomponenten
-
-Die ist mehr die "Eingabe" fuer die Anforderungsanalyse in der ersten Woche nach dem Seminar:
-
-- Varianten speichern (Datenbank)
-- Anfragen stellen
-- Anfragen beantworten
-- Datensicherheit
