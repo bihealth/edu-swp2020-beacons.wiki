@@ -1,6 +1,26 @@
-## Short List
+## Reading List
 
-- ["Beacon"](#beacon)
+The following items are useful to look at before the start of the course.
+For some resources (as some papers), it will be possible to read them end-to-end.
+For the most, it makes more sense to get an overview and first impression.
+The topics covered within will be covered (in varying detail) in the seminar in the beginning of the course and will be used during your work in the remaining time.
+
+- Beacons
+    - [The Beacon Paper](https://www.nature.com/articles/s41587-019-0046-x)
+    - Beacon Network
+        - https://beacon-network.org/#/
+        - About: https://beacon-network.org/#/about
+        - API: https://beacon-network.org/#/developers/api/beacon-network
+- REST Tutorial using the GitHub API
+    - https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/
+- Testing in Python with `pytest`
+    - https://docs.pytest.org/en/latest/
+    - Tutorial: https://www.guru99.com/pytest-tutorial.html
+- Git
+    - [GitHub Lab: Interactive Tutorial](https://lab.github.com/)
+    - [Helpful Tips](http://gitready.com/)
+
+The following list can be used for reference but the material above is already too large to consume completely before the start of the course.
 
 ## Literature
 
