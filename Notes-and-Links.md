@@ -39,6 +39,8 @@ The following list can be used for reference but the material above is already t
     - https://intermediate-and-advanced-software-carpentry.readthedocs.io/en/latest/idiomatic-python.html
 - Hitchiker's Guide to Python
     - https://docs.python-guide.org/
+- Python Patterns
+    - https://python-patterns.guide/
 - Flake8
     - https://www.google.com/search?client=ubuntu&channel=fs&q=flake8&ie=utf-8&oe=utf-8
 - black code formatter
