@@ -7,3 +7,4 @@ Please excuse the mixup of German/English.
 - [Notes / Links](Notes-and-Links)
 - [Schedule (updated over time)](Schedule)
 - [Seminar Aims](Seminar-Aims)
+- [Seminar Slides](Seminar-Slides)
