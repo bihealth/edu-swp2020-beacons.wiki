@@ -5,4 +5,5 @@ Please excuse the mixup of German/English.
 - [Formalities / Red Tape](Formalities-and-Red-Tape)
 - [Tasks and Components](Tasks-and-Components)
 - [Notes / Links](Notes-and-Links)
-- [Schedule (updated)](Schedule)
+- [Schedule (updated over time)](Schedule)
+- [Seminar Aims](Seminar-Aims)
