@@ -19,6 +19,7 @@ The topics covered within will be covered (in varying detail) in the seminar in 
 - Git
     - [GitHub Lab: Interactive Tutorial](https://lab.github.com/)
     - [Helpful Tips](http://gitready.com/)
+    - [Git Feature Branches](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 The following list can be used for reference but the material above is already too large to consume completely before the start of the course.
 
