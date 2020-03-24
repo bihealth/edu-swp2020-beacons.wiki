@@ -386,7 +386,7 @@ if __name__ == "__main__":
     host:~$ sudo pip install pipenv  # the only sudo
     host:~$ pipenv --python $(which python)  # create new Pipfile
     host:~$ pipenv shell
-    (pipenv) host:~$ pip install "attrs ==19.3.0" "django >=1.11,<2.0"
+    (pipenv) host:~$ pipenv install "attrs ==19.3.0" "django >=1.11,<2.0"
     # will create Pipfile.lock
     ```
 - The `Pipfile` defines requirements while `Pipfile.lock` fixes the versions.
