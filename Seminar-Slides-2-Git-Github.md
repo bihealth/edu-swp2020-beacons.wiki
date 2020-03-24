@@ -120,24 +120,81 @@ host:~$
 
 ---
 
-### Repositories, Branches, and Tags
+### Remotes, Branches, and Tags
+
+**Remotes**
+
+- Git can manage multiple remote repositories ("remotes") but we will not need it here.
+- The default remote `origin` will be enough for our purposes.
+
+**Branches**
+
+- Branches are **the central concept** in Git.
+- The "standard"/"default" branch is usually called `master`.
+- Usually, this will become the "next" release.
+- Development should happen on **feature branches**.
+
+**Tags**
+
+- In Git, these are just labels of a certain version.
 
 ---
 
 ### Forking on GitHub
 
----
-
-### The Case Against Forking
+- GitHub allows you to **fork** a project to get an independent copy.
+- This allows the more decoupled development of a project.
+- **We will not use this** as it harder to track what is currently happening.
+- Instead, we will focus on using **feature branches in the main repository**.
 
 ---
 
 ### The Historian: `git log`
 
+Useful for seeing the history of a repository and files.
+
+```bash
+host:~$ git log
+git log
+commit 756520db990450d118acf5d7c0ebf03e53016117 (HEAD -> master, origin/master, origin/HEAD)
+Author: Manuel Holtgrewe <manuel.holtgrewe@bihealth.de>
+Date:   Tue Mar 24 06:35:46 2020 +0100
+
+    Adding GitHub action for continuous integration.
+[...]
+```
+
+See `man git-log` for more information (loads of docs online).
+
+Pretty logs with graphs from [StackOverflow](https://stackoverflow.com/a/9074343/84349):
+
+```bash
+host:~$ cat > ~/.gitconfig <<"EOF"
+[alias]
+lg1 = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all
+lg2 = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)' --all
+lg = !"git lg1"
+EOF
+```
+
+Note: The GitHub website is also handy.
+
 ---
 
 ### A Simple Branching Model
 
+- Start at current `master` (`git checkout master && git pull origin master`)
+- Create a new feature branch (`git checkout -b feature/short-description`)
+- Develop (`$EDIT; git commit`)
+- Push to remote feature branch `git push origin`
+- Create **merge request** on GitHub.
+- Merge there.
+- Get from origin `git checkout master && git pull origin`.
+
 ---
 
-### The GitHub Pull Request Cycle
+### GitHub Pull Requests
+
+- Allows to review and comment on changes.
+- Merge feature branch into remote branch with click of button.
+- **Continuous Integration**.
