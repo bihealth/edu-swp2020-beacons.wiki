@@ -91,9 +91,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> x = f()
 >>> x
 <generator object f at 0x7ff08ccbd5f0>
->>> [x.next() for i in range(10)]
+>>> [next(x) for i in range(10)]
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
->>> [x.next() for i in range(10)]
+>>> [next(x) for i in range(10)]
 [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
 >>> list(x)  # will not terminate
 ```
