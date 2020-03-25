@@ -181,7 +181,7 @@ NB: the status code (1xx: infor, 2xx: success, 3xx: redirection, 4xx: client err
 
 ## REST - Represential State Transfer
 
-*Some resources: [[1]](https://www.restapitutorial.com/), [[2]](https://realpython.com/api-integration-in-python/)*
+*Some resources: [[1]](https://www.restapitutorial.com/), [[2]](https://realpython.com/api-integration-in-python/), [[3]](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)*
 
 ---
 
@@ -195,3 +195,46 @@ NB: the status code (1xx: infor, 2xx: success, 3xx: redirection, 4xx: client err
     - `DELETE /users/:name/` -- delete user
     - `PUT /users/:name/` -- replace user info
     - `PATCH /users/:name` -- update user info
+
+---
+
+### Example REST Client in Python
+
+```python
+import json
+import requests
+
+try:
+    r = requests.get("https://github.com/users/holtgrewe/")
+    r.raise_for_status()
+except requests.exceptions.HTTPError as err:
+    raise SystemExit(err)
+
+print(json.dumps(r.json())
+```
+
+---
+
+### Example REST Server in Python
+
+```python
+from flask import Flask, jsonify
+
+app = Flask(__name__)
+
+@app.route("/hello/<username>/", methods=["GET"])
+def greet(username):
+    return jsonify({"message", "Hello %s" % username})
+
+if __name__ == "__main__":
+    app.run(debug=True)
+```
+
+```bash
+host:~$ python server.py
+```
+
+- NB: the number of web and REST libraries in Python is high
+- two popular web frameworks are Flask/Django
+    - Flask (pretty minimal, easy to start but hard to use in larger projects)
+    - Django (comprehensive, learning curve a bit steeper)
