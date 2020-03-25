@@ -120,6 +120,8 @@ http://example.com/some/path?query=value&b=c
     1. Open TCP connection to port (80/443)
     2. Send request
     3. Receive response
+- Both request and response have **header** and a **body**.
+    - (your browser can display the ones it uses to you)
 
 ### Example HTTP Session
 
@@ -145,4 +147,51 @@ host:~$ nc -C example.com 80
 < [... redacted ...]
 ```
 
+NB: the status code (1xx: infor, 2xx: success, 3xx: redirection, 4xx: client error, 5xx: server error).
+
+### HTTP actions (GET vs. POST)
+
+- HTTP knows severall actions
+- The web primarily uses GET and POST
+    - GET: "type an address into your browser" (no body)
+    - POST: "form submission" (has body)
+- REST APIs commonly use:
+    - GET: read
+    - POST: create
+    - PUT: update/replace
+    - PATCH: update/modify
+    - DELETE: remove
+
 ---
+
+## RPC - Remote Procedure Calls
+
+*Here is all you need to know for now, Wikipedia has more.*
+
+- There are many protocols that allow procedure/function calls over the network.
+- One important distinction whether they are state**ful** or state**less**.
+    - "state" refers to data within a given session
+    - if the session is broken (networks fail!), state might be lost (depending on the protocol) or the application might go into undefined state (even worse, think banks/medical devices)
+- HTTP is stateless, REST is stateless
+    - there can be state in memory, databases, files, ... on both client and server
+    - the protocol has no state (just header + body)
+    - stateful sessions can be implemented **on top** of HTTP/REST
+
+---
+
+## REST - Represential State Transfer
+
+*Some resources: [[1]](https://www.restapitutorial.com/), [[2]](https://realpython.com/api-integration-in-python/)*
+
+---
+
+### RESTful APIs
+
+- See it in action? [GitHub API for users](https://api.github.com/users/holtgrewe)
+- URLs provide access to actions on objects, on a fictional site:
+    - `GET /users/` -- list users
+    - `GET /users/:name/` -- get specific user
+    - `POST /users/` -- create user, data in body
+    - `DELETE /users/:name/` -- delete user
+    - `PUT /users/:name/` -- replace user info
+    - `PATCH /users/:name` -- update user info
