@@ -33,7 +33,9 @@ Classically, there are five network layers:
     - HTTP: no session, presentation = text, application = HTTP
     - HTTPS: session = SSL, presentation = text, application = HTTP
 
-### Network Programming
+---
+
+### Network Programming (1)
 
 Our operating system gives us **sockets**, important properties:
 
@@ -43,12 +45,19 @@ Our operating system gives us **sockets**, important properties:
     - non-root users can only open server ports >1024
 - (TCP vs UDP; HTTP uses TCP)
 
+---
+
+### Network Programming (2)
+
+
 For HTTP(S):
 
 - server listens on an **address**(`127.0.0.1` == localhost, `0.0.0.0` == everywhere)
 - server listens on port (HTTP: 80, HTTPS: 443)
     - commonly used high ports: 8080, 8443
 - server responds to TCP protocol for HTTP(S)
+
+---
 
 ### Server Sockets in Python
 
@@ -59,9 +68,9 @@ For HTTP(S):
 ```python
 import socket
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as serversocket:
-    serversocket.bind(("127.0.0.1", 80))
+    serversocket.bind(("127.0.0.1", 8080))
     serversocket.listen(5)  # refuse after 5 unhandled
-    conn, addr = s.accept()
+    conn, addr = serversocket.accept()
     with conn:
         print("Connected by", addr)
         while True:
@@ -70,6 +79,8 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as serversocket:
             conn.sendall(data)
 ```
 
+---
+
 ### Client Sockets in Python
 
 **Client**
@@ -77,9 +88,10 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as serversocket:
 ```python
 import socket
 with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
-    s.connect(("127.0.0.1", 80))  # to 80, *from a random high port*
+    s.connect(("127.0.0.1", 8080))  # to 8080, *from a random high port*
     s.sendall(b"Hello, world")
     data = s.recv(1024)
+
 print("Received", repr(data))
 ```
 
@@ -113,6 +125,8 @@ http://example.com/some/path?query=value&b=c
 - By default: no user/password, port is 80 for HTTP (443 for HTTPS), fragment is empty (query would also be empty).
 - NB: user and password used for HTTP Auth Basic, most of the web uses cookies via HTTP headers.
 
+---
+
 ### The HTTP Protocol
 
 - [Mozilla has this wonderful documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP)
@@ -122,6 +136,8 @@ http://example.com/some/path?query=value&b=c
     3. Receive response
 - Both request and response have **header** and a **body**.
     - (your browser can display the ones it uses to you)
+
+---
 
 ### Example HTTP Session
 
@@ -148,6 +164,8 @@ host:~$ nc -C example.com 80
 ```
 
 NB: the status code (1xx: infor, 2xx: success, 3xx: redirection, 4xx: client error, 5xx: server error).
+
+---
 
 ### HTTP actions (GET vs. POST)
 
@@ -198,6 +216,20 @@ NB: the status code (1xx: infor, 2xx: success, 3xx: redirection, 4xx: client err
 
 ---
 
+### Reminder: Pipenv Setup
+
+```bash
+host:~$ sudo pip install pipenv
+host:~$ mkdir rest
+host:~$ cd rest
+host:rest$ pipenv --python python3
+host:rest$ pipenv shell
+(rest) host:rest$ pipenv install flask requests
+(rest) host:rest$ python -c 'import requests, flask'
+```
+
+---
+
 ### Example REST Client in Python
 
 ```python
@@ -205,12 +237,12 @@ import json
 import requests
 
 try:
-    r = requests.get("https://github.com/users/holtgrewe/")
+    r = requests.get("https://api.github.com/users/holtgrewe")
     r.raise_for_status()
 except requests.exceptions.HTTPError as err:
     raise SystemExit(err)
 
-print(json.dumps(r.json())
+print(json.dumps(r.json(), indent="  "))
 ```
 
 ---
@@ -224,7 +256,7 @@ app = Flask(__name__)
 
 @app.route("/hello/<username>/", methods=["GET"])
 def greet(username):
-    return jsonify({"message", "Hello %s" % username})
+    return jsonify({"message": "Hello %s" % username})
 
 if __name__ == "__main__":
     app.run(debug=True)
