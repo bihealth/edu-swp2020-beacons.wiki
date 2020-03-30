@@ -14,6 +14,7 @@ marp: true
 2. Requirements Engineering & Planning -- ~week 13-14
 3. Implementation & Iterations -- week 15-20
 4. Final Report & Presentation -- week 21
+    - Presentation May 25
 
 ---
 
