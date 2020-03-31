@@ -78,4 +78,11 @@ _Zwei Möglichkeiten:_
  * Second, to execute a DELETE statement, you need to create a Cursor object using the cursor() method of the Connection object.
  * Third, execute the  DELETE statement using the execute() method of the Cursor object. In case you want to pass the arguments to the statement, you use a question mark ( ?) for each argument.
 
+7. **Find duplicates**:
+ * use the SQLite SELECT DISTINCT clause to remove duplicate rows in the result set
+   [[1]](https://www.sqlitetutorial.net/sqlite-select-distinct)
+ * find duplicate column value 
+  [[2]](https://stackoverflow.com/questions/21980064/find-duplicate-column-value-in-sqlite)
+  [[3]](https://grox.net/sysadm/db/sqlite_find_dupes)
+
 [SQLite Python](https://www.sqlitetutorial.net/sqlite-python/)
