@@ -20,7 +20,8 @@
 # Flask - RestAPI 
 
 [Quelle 4](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
-*sehr ausführliche
+
+*sehr ausführlich
 [Quelle 5](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xxiii-application-programming-interfaces-apis)
 
 
