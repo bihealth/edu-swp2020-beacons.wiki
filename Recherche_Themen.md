@@ -1,1 +1,5 @@
-Jinsoo -  rest, html
+Jinsoo   -  rest, html
+Leonardo -
+Julia    -
+Leylanur - 
+Naomi    - 
