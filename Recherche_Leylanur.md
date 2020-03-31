@@ -11,7 +11,7 @@
 
 # Flask - HTTP Methoden
 
-*[Quelle 3](https://www.tutorialspoint.com/flask/flask_http_methods.htm)
+[Quelle 3](https://www.tutorialspoint.com/flask/flask_http_methods.htm)
 
 # argparse
 
