@@ -86,3 +86,38 @@ _Zwei Möglichkeiten:_
   [[3]](https://grox.net/sysadm/db/sqlite_find_dupes)
 
 [SQLite Python](https://www.sqlitetutorial.net/sqlite-python/)
+-----------------------------------------------------------------------------------------------------------
+# Was ist FLask?
+
+=> Webframework (Software für dynamische Webseiten Entwicklung)
+- kommuniziert über die WSGI-Schnittstelle [[->]](https://de.wikipedia.org/wiki/Web_Server_Gateway_Interface), derzeit die aktuelle Entwicklung für die Kommunikation zwischen Webserver und Webanwendungen im Python-Umfeld
+- bietet Erweiterungen an, wie: AUthentifizierung, Abstraktionsschicht für Datenbanken und Kompatibilität zu vielen Datenbanksystemen (z.B. SQLite). 
+
+[Flask Extensions](https://flask.palletsprojects.com/en/1.1.x/extensions/)
+
+## Minimal application in general:
+
+1. import class flask
+2. first argument is the name of the application’s module or package
+3. use route() decorator to tell Flask what URL should trigger our function.
+4. run using flask command by exporting the FLASK_APP environment in your terminal
+
+[Flask Quickstart](https://flask.palletsprojects.com/en/1.1.x/quickstart/#quickstart)
+
+## HTML in Flask 
+- used by/for? templates
+
+- <https://flask.palletsprojects.com/en/1.1.x/htmlfaq/>
+- <https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-ii-templates>
+
+[Templates](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/)
+are used to render HTML which will display in the user’s browser. 
+
+-> used by Flask documentation and example applications
+
+**HTML:** _ist der grundlegendste Baustein des Webs. Es beschreibt und definiert den Inhalt einer Webseite zusammen mit dem grundlegenden Layout der Webseite. Neben HTML werden im Allgemeinen andere Technologien verwendet, um das Erscheinungsbild (CSS) oder die Funktionalität/Verhalten (JavaScript) einer Webseite zu beschreiben._ [[->]](https://developer.mozilla.org/de/docs/Web/HTML)
+
+### Flask Tutorials
+1. <https://flask.palletsprojects.com/en/1.1.x/tutorial/>
+2. <https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world-legacy>
+3. <https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world> (new version of 2.)
