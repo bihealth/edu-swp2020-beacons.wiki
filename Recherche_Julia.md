@@ -13,12 +13,15 @@ FROM variants
 WHERE chr = '1', pos = '1', alt = 'C', ref = 'A'
 ```
 ### Einbindung in Python
-### sqlite3
+### sqlite3/ apsw
 * SQL interface compliant mit DB-API 2.0 = PEP 249
+* apsw nutzt diesen compliant nicht
+* apsw erlaubt die Nutzung verschiedener threads
 * connection und communicate mit DB:
 ```python
 #build connection and creates database
 con = splite3.connect('test.db')
+con = apsw.connect('test.db')
 
 #open cursor to "communicate/work" with DB
 c = con.cursor()
@@ -42,3 +45,5 @@ con.close()
 [4] <https://www.sqlitetutorial.net/sqlite-python/>
 
 [5]<https://wiki.ubuntuusers.de/SQLite/>
+
+[6]<https://rogerbinns.github.io/apsw/>
