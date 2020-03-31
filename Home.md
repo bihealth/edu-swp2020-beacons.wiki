@@ -15,3 +15,4 @@ Please excuse the mixup of German/English.
 - [Seminar Slides Day 3: Variants and Beacons](Seminar-Slides-3-Variants-Beacons)
 - [Seminar Slides Day 3: Software Specifications](Seminar-Slides-3-Software-Specifications)
 - [Notes Architecture/Code](Notes-Architecture-Code)
+- [Beispielseite](Beispiel Seite)
