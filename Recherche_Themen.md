@@ -1,5 +1,5 @@
 ### Jinsoo   -  rest, html
 ### Leonardo - flask, html, post
-### Julia    -
+### Julia    - sqlite
 ### Leylanur - 
 ### Naomi    - 
