@@ -1,5 +1,6 @@
 ## Frontend
 
+Input : Variant
 
 
 
@@ -8,6 +9,10 @@
 * https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/ <br/>
 * https://zellwk.com/blog/crud-express-mongodb/ <br/>
 
+
+Resource
+Methods
+Representation
 
 GET https://beacon-network.org/api/organizations   #GET List Organization <br/>
 GET https://beacon-network.org/api/beacons/amplab  #GET Beacon
