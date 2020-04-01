@@ -13,4 +13,4 @@ https://pythonise.com/series/learning-flask/flask-working-with-forms
 forms in python
 
 https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-iv-database
-sehr umfangreich
+sehr umfangreiches Tutorium
