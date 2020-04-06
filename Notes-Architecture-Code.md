@@ -152,37 +152,32 @@ class VariantStringParser:
 class DatabaseConnection:
     def run_query(var):  # => [AnnotatedVariant]
          pass
+```
 
+```
+## file beacon/settings.py
 
+PATH_DATABASE = None
 
+## file beacon/flask_app.py
 
+from . import settings
 
+app = Flask(__name__)
 
+db_connection = DatabaseConnection(settings.PATH_DATABASE)
 
+## beacon/flask_app.py
 
+from . import settings
 
+def run():
+    # ...
+    args = parser.parse_args() # ...
+    settings.PATH_DATABASE = args.path_database
+    from . flask_app import app
+    app.run_server() # ...
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+if __name__ == "__main__":
+    run()
 ```
