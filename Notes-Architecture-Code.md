@@ -154,7 +154,7 @@ class DatabaseConnection:
          pass
 ```
 
-```
+```bash
 ## file beacon/settings.py
 
 PATH_DATABASE = None
